@@ -1,0 +1,1 @@
+window.VIDEO_CHAPTERS = [{"t": 5.0, "title": "Task"}, {"t": 45.21, "title": "Problem"}, {"t": 90.79, "title": "Idea"}, {"t": 144.33, "title": "Representation"}, {"t": 188.75, "title": "Objective"}, {"t": 231.88, "title": "Online inference"}, {"t": 275.71, "title": "Together"}, {"t": 312.04, "title": "Results"}, {"t": 362.83, "title": "Recap"}];
